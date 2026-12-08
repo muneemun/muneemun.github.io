@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<developer>
+  <name>Muni Studio</name>
+  <landingUrl>https://muneemun.github.io/</landingUrl>
+  <developerStoreUrl><![CDATA[https://play.google.com/store/apps/dev?id=5841009832663155868]]></developerStoreUrl>
+  <apps>
+    <app id="com.modu.timetable">
+      <name>모두의 시간표</name>
+      <playStoreUrl><![CDATA[https://play.google.com/store/apps/details?id=com.modu.timetable]]></playStoreUrl>
+    </app>
+    <app id="com.munistudio.socialorbit">
+      <name>SocialOrbit</name>
+      <playStoreUrl><![CDATA[https://play.google.com/store/apps/details?id=com.munistudio.socialorbit]]></playStoreUrl>
+    </app>
+    <app id="com.tempotimer.workout">
+      <name>TempoTimer</name>
+      <playStoreUrl><![CDATA[https://play.google.com/store/apps/details?id=com.tempotimer.workout]]></playStoreUrl>
+    </app>
+    <app id="com.munistudio.homecycle">
+      <name>HomeCycle</name>
+      <playStoreUrl><![CDATA[https://play.google.com/store/apps/details?id=com.munistudio.homecycle]]></playStoreUrl>
+    </app>
+  </apps>
+</developer>
