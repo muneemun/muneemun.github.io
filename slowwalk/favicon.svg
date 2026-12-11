@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="abg" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#1E212B"/>
+      <stop offset="55%" stop-color="#12141C"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <radialGradient id="aaura1" cx="68%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#87A878" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#87A878" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#87A878" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aaura2" cx="28%" cy="72%" r="54%">
+      <stop offset="0%" stop-color="#F4D35E" stop-opacity="0.24"/>
+      <stop offset="58%" stop-color="#D96B43" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#D96B43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aaura3" cx="76%" cy="74%" r="48%">
+      <stop offset="0%" stop-color="#D96B43" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#D96B43" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="acard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#EDE7DA"/>
+    </linearGradient>
+    <radialGradient id="alens" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#282B36"/>
+      <stop offset="65%" stop-color="#14151A"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
+    </radialGradient>
+    <radialGradient id="airis" cx="50%" cy="50%" r="50%">
+      <stop offset="58%" stop-color="#87A878" stop-opacity="0"/>
+      <stop offset="76%" stop-color="#87A878" stop-opacity="0.45"/>
+      <stop offset="92%" stop-color="#A8C79B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#87A878" stop-opacity="0.15"/>
+    </radialGradient>
+    <filter id="aglow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="ashadow" x="-25%" y="-20%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#05060A" flood-opacity="0.62"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#abg)"/>
+  <rect width="1024" height="1024" fill="url(#aaura1)"/>
+  <rect width="1024" height="1024" fill="url(#aaura2)"/>
+  <rect width="1024" height="1024" fill="url(#aaura3)"/>
+  <g filter="url(#aglow)" opacity="0.46">
+    <path d="M 564.56 180.14 A 336.00 336.00 0 0 1 773.12 300.55" fill="none" stroke="#F4D35E" stroke-width="62" stroke-linecap="round"/><path d="M 825.68 391.59 A 336.00 336.00 0 0 1 825.68 632.41" fill="none" stroke="#D96B43" stroke-width="62" stroke-linecap="round"/><path d="M 773.12 723.45 A 336.00 336.00 0 0 1 564.56 843.86" fill="none" stroke="#F4978E" stroke-width="62" stroke-linecap="round"/><path d="M 459.44 843.86 A 336.00 336.00 0 0 1 250.88 723.45" fill="none" stroke="#B49FCC" stroke-width="62" stroke-linecap="round"/><path d="M 198.32 632.41 A 336.00 336.00 0 0 1 198.32 391.59" fill="none" stroke="#5DA9E9" stroke-width="62" stroke-linecap="round"/><path d="M 250.88 300.55 A 336.00 336.00 0 0 1 459.44 180.14" fill="none" stroke="#87A878" stroke-width="62" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M 564.56 180.14 A 336.00 336.00 0 0 1 773.12 300.55" fill="none" stroke="#F4D35E" stroke-width="58" stroke-linecap="round"/><path d="M 825.68 391.59 A 336.00 336.00 0 0 1 825.68 632.41" fill="none" stroke="#D96B43" stroke-width="58" stroke-linecap="round"/><path d="M 773.12 723.45 A 336.00 336.00 0 0 1 564.56 843.86" fill="none" stroke="#F4978E" stroke-width="58" stroke-linecap="round"/><path d="M 459.44 843.86 A 336.00 336.00 0 0 1 250.88 723.45" fill="none" stroke="#B49FCC" stroke-width="58" stroke-linecap="round"/><path d="M 198.32 632.41 A 336.00 336.00 0 0 1 198.32 391.59" fill="none" stroke="#5DA9E9" stroke-width="58" stroke-linecap="round"/><path d="M 250.88 300.55 A 336.00 336.00 0 0 1 459.44 180.14" fill="none" stroke="#87A878" stroke-width="58" stroke-linecap="round"/>
+  </g>
+  <circle cx="512" cy="512" r="256" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="4"/>
+  <g transform="rotate(-4.5 512 512)" filter="url(#ashadow)">
+    <!-- Mini Warm Cotton Polaroid / Viewfinder Card -->
+    <rect x="370" y="340" width="284" height="344" rx="30" fill="url(#acard)"/>
+    <rect x="371.5" y="341.5" width="281" height="341" rx="28.5" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="3"/>
+    <!-- Dark espresso optical lens chamber -->
+    <circle cx="512" cy="482" r="94" fill="#181614"/>
+    <circle cx="512" cy="482" r="82" fill="url(#alens)"/>
+    <circle cx="512" cy="482" r="68" fill="url(#airis)"/>
+    <circle cx="512" cy="482" r="34" fill="#0B0C10" stroke="rgba(255,255,255,0.14)" stroke-width="3"/>
+    <!-- Optical glass specular reflection -->
+    <ellipse cx="486" cy="454" rx="20" ry="11" fill="#FFFFFF" opacity="0.62" transform="rotate(-34 486 454)"/>
+    <circle cx="534" cy="508" r="7" fill="#87A878" opacity="0.55"/>
+    <!-- Warm butter focus dot -->
+    <circle cx="614" cy="382" r="14" fill="#F4D35E"/>
+    <!-- Minimalist editorial chin line -->
+    <rect x="444" y="618" width="136" height="12" rx="6" fill="#181614" opacity="0.18"/>
+    <circle cx="424" cy="624" r="6" fill="#87A878"/>
+  </g></svg>
