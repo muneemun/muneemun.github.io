@@ -12,12 +12,13 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Hiragino Sans","Yu Gothic UI",sans-serif;overflow-wrap:anywhere}
 :lang(ko){word-break:keep-all}
 :lang(ja){word-break:normal;font-family:"Hiragino Sans","Yu Gothic UI",Meiryo,system-ui,sans-serif}
+:lang(zh-TW){font-family:"PingFang TC","Microsoft JhengHei UI",system-ui,sans-serif}
 main,header{max-width:720px;margin:0 auto;padding:0 20px}
 header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding-top:24px}
 header>a{display:flex;align-items:center;gap:10px;font-weight:700;color:inherit;text-decoration:none}
 header img{width:40px;height:40px;border-radius:10px}
-nav{margin-left:auto;display:flex;gap:4px}
-nav a{padding:8px 10px;color:var(--soft)}
+nav{flex-basis:100%;display:flex;flex-wrap:wrap;gap:0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+nav a{padding:8px 0;color:var(--soft);font-size:16px}
 nav a[aria-current]{color:var(--ink);font-weight:700}
 main{padding-bottom:64px}
 h1{font-size:28px;line-height:1.3;margin:36px 0 4px}
@@ -35,7 +36,7 @@ article+article{border-top:1px solid var(--line);margin-top:48px}
 </style>
 </head>
 <body>
-<header><a href="./" data-keep><img src="icon.png" alt="">FollowFit</a><nav aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a></nav></header>
+<header><a href="./" data-keep><img src="icon.png" alt="">FollowFit</a><nav aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" lang="en">English</a><a href="#ja" lang="ja">日本語</a><a href="#es" lang="es">Español</a><a href="#pt-BR" lang="pt-BR">Português</a><a href="#de" lang="de">Deutsch</a><a href="#fr" lang="fr">Français</a><a href="#id" lang="id">Indonesia</a><a href="#tr" lang="tr">Türkçe</a><a href="#zh-TW" lang="zh-TW">繁體中文</a></nav></header>
 <main>
 <article id="ko" lang="ko" data-title="팔로우핏">
 <h1>팔로우핏</h1>
@@ -55,12 +56,54 @@ article+article{border-top:1px solid var(--line);margin-top:48px}
 <p>画面の動きを見ながら自分のペースでまねできる、初心者向けの運動アプリです。</p>
 <ul class="links"><li><a href="privacy.html" data-keep>プライバシーポリシー</a></li><li><a href="terms.html" data-keep>利用規約</a></li><li><a href="mailto:munistudio.help@gmail.com">お問い合わせ: munistudio.help@gmail.com</a></li></ul>
 </article>
+<article id="es" lang="es" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Ejercicios fáciles para seguir en pantalla</p>
+<p>App de ejercicio para principiantes. Mira los movimientos en pantalla y síguelos a tu ritmo.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Política de privacidad</a></li><li><a href="terms.html" data-keep>Términos del servicio</a></li><li><a href="mailto:munistudio.help@gmail.com">Contacto: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="pt-BR" lang="pt-BR" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Exercícios fáceis para acompanhar na tela</p>
+<p>App de exercícios para iniciantes. Veja os movimentos na tela e acompanhe no seu ritmo.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Política de Privacidade</a></li><li><a href="terms.html" data-keep>Termos de Uso</a></li><li><a href="mailto:munistudio.help@gmail.com">Contato: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="de" lang="de" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Einfache Übungen zum Mitmachen</p>
+<p>Eine Trainings-App für Einsteiger. Sieh dir die Übungen auf dem Bildschirm an und mach in deinem Tempo mit.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Datenschutzerklärung</a></li><li><a href="terms.html" data-keep>Nutzungsbedingungen</a></li><li><a href="mailto:munistudio.help@gmail.com">Kontakt: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="fr" lang="fr" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Des exercices faciles à suivre</p>
+<p>Une appli de sport pour débutants. Regarde les mouvements à l'écran et suis-les à ton rythme.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Politique de confidentialité</a></li><li><a href="terms.html" data-keep>Conditions d'utilisation</a></li><li><a href="mailto:munistudio.help@gmail.com">Contact: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="id" lang="id" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Gerakan mudah untuk diikuti</p>
+<p>Aplikasi latihan untuk pemula. Lihat gerakan di layar dan ikuti sesuai tempomu.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Kebijakan Privasi</a></li><li><a href="terms.html" data-keep>Ketentuan Layanan</a></li><li><a href="mailto:munistudio.help@gmail.com">Kontak: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="tr" lang="tr" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">Takip etmesi kolay hareketler</p>
+<p>Yeni başlayanlar için egzersiz uygulaması. Hareketleri ekranda izle ve kendi temponda takip et.</p>
+<ul class="links"><li><a href="privacy.html" data-keep>Gizlilik Politikası</a></li><li><a href="terms.html" data-keep>Kullanım Koşulları</a></li><li><a href="mailto:munistudio.help@gmail.com">İletişim: munistudio.help@gmail.com</a></li></ul>
+</article>
+<article id="zh-TW" lang="zh-TW" data-title="FollowFit">
+<h1>FollowFit</h1>
+<p class="date">看著畫面輕鬆跟著動</p>
+<p>適合初學者的運動 App。看著畫面上的動作，用自己的節奏跟著做。</p>
+<ul class="links"><li><a href="privacy.html" data-keep>隱私權政策</a></li><li><a href="terms.html" data-keep>服務條款</a></li><li><a href="mailto:munistudio.help@gmail.com">聯絡我們: munistudio.help@gmail.com</a></li></ul>
+</article>
 </main>
 <script>
 document.documentElement.classList.add('js');
 function show(){
- const all=['ko','en','ja'],want=location.hash.slice(1),nav=(navigator.language||'en').slice(0,2);
- const l=all.includes(want)?want:all.includes(nav)?nav:'en';
+ const all=[...document.querySelectorAll('article')].map(a=>a.id),want=location.hash.slice(1),nav=(navigator.language||'en').toLowerCase().slice(0,2);
+ const l=all.includes(want)?want:all.find(c=>c.slice(0,2)===nav)||'en';
  document.documentElement.lang=l;
  document.querySelectorAll('article').forEach(a=>a.classList.toggle('on',a.id===l));
  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+l?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
